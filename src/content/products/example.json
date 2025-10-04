@@ -1,0 +1,18 @@
+[
+                {
+                  "id": "k-001",
+                  "slug": "kompressionsstrumpf-basic",
+                  "name": "Kompressionsstrumpf Basic",
+                  "price": 49.9,
+                  "image": "/images/products/kompressionsstrumpf-basic.jpg",
+                  "vat": 0.19
+                },
+                {
+                  "id": "b-002",
+                  "slug": "bandage-knie",
+                  "name": "Kniebandage Aktiv",
+                  "price": 69.0,
+                  "image": "/images/products/kniebandage-aktiv.jpg",
+                  "vat": 0.19
+                }
+              ]
